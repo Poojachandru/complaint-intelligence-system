@@ -1,0 +1,11 @@
+complaint_id,product,company,complaint_text
+1,Credit card,ABC Bank,"They charged late fees even though I paid on time. Customer service did not respond properly."
+2,Loan,XYZ Finance,"My loan application was denied without explanation. I provided all documents."
+3,Mortgage,HomeFirst,"The mortgage processing took too long. They keep asking for repeated paperwork."
+4,Credit reporting,EquiTrust,"Incorrect information on my credit report. I never opened that account."
+5,Bank account,ABC Bank,"Funds were withdrawn without my authorization. The bank is not helping."
+6,Loan,XYZ Finance,"Interest rate was changed suddenly. I wasn't informed about new policy."
+7,Credit card,QuickCard,"Card was blocked for no reason. I couldn't reach support for 3 days."
+8,Credit reporting,EquiTrust,"Credit score dropped by 80 points for no reason. Very stressful."
+9,Bank account,SafeMoney,"ATM swallowed my card and charged extra fees."
+10,Mortgage,HomeFirst,"They miscalculated my monthly mortgage payment and refused to fix it."
